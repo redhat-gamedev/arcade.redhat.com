@@ -1,0 +1,3 @@
+[submodule "games/pod-escape"]
+	path = games/pod-escape
+	url = https://github.com/CodeCafeOpenShiftGame/podescape.io.git
